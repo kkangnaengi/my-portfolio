@@ -5,7 +5,7 @@ import SectionCard from '../components/ui/section-card';
 export default function AboutMe() {
   return (
     <PageContainer>
-      <SectionCard title="About Me">
+      <SectionCard title="🧑‍🌾 About Me">
         자기소개, 경력, 학력 등이 들어갈 자리입니다.
       </SectionCard>
     </PageContainer>

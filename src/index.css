@@ -1,55 +1,53 @@
-/* 컬러 팔레트 (Gentle Monster 기반, docs: 컬러 팔레트 디자인 시스템.md) */
+/* 컬러 팔레트: 옥수수 농장 (흙갈색 · 옥수수노랑 · 크림) */
 :root {
-  /* Primary Colors */
-  --color-primary: #111111;
-  --color-primary-light: #555555;
-  --color-primary-dark: #000000;
+  --color-primary: #4A2E1B;
+  --color-primary-light: #7A5A44;
+  --color-primary-dark: #2F1C0F;
+  --color-secondary: #FFF0B8;
+  --color-accent: #C2461F;
+  --color-bg-primary: #FFF9E8;
+  --color-bg-secondary: #FFFEF8;
+  --color-text-primary: #3B2414;
+  --color-text-secondary: #6B5340;
+  --color-text-muted: #9C8773;
+  --color-button-primary: #4A2E1B;
+  --color-button-hover: #7A5A44;
+  --color-link: #3B2414;
+  --color-link-hover: #C2461F;
+  --color-border: #E6D3A8;
 
-  /* Secondary Colors */
-  --color-secondary: #E9E6E1;
-  --color-accent: #E8541E;
+  /* Barn (빨간 헛간 배경) */
+  --color-header: #7E1A12;
+  --color-header-text: #FFF3D6;
+  --color-barn: #B52C20;
+  --color-barn-line: #9C2419;
 
-  /* Background Colors */
-  --color-bg-primary: #FFFFFF;
-  --color-bg-secondary: #F5F5F5;
-
-  /* Text Colors */
-  --color-text-primary: #111111;
-  --color-text-secondary: #555555;
-  --color-text-muted: #999999;
-
-  /* Interactive Colors */
-  --color-button-primary: #111111;
-  --color-button-hover: #555555;
-  --color-link: #111111;
-  --color-link-hover: #E8541E;
-
-  /* Border */
-  --color-border: #E5E5E5;
+  /* Font */
+  --font-title: 'Jua', 'Roboto', sans-serif;
+  --font-logo: 'Luckiest Guy', 'Jua', sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-primary: #FFFFFF;
-    --color-primary-light: #BBBBBB;
-    --color-primary-dark: #FFFFFF;
+    --color-primary: #FFE08A;
+    --color-primary-light: #FFD84D;
+    --color-primary-dark: #FFC928;
+    --color-secondary: #3A3320;
+    --color-accent: #FF9B54;
+    --color-bg-primary: #1E1A12;
+    --color-bg-secondary: #2A2418;
+    --color-text-primary: #FFF3D6;
+    --color-text-secondary: #D6C49E;
+    --color-text-muted: #8F805F;
+    --color-button-primary: #FFE08A;
+    --color-button-hover: #FFD84D;
+    --color-link: #FFF3D6;
+    --color-link-hover: #FF9B54;
+    --color-border: #4A3F27;
 
-    --color-secondary: #2A2926;
-    --color-accent: #FF7A45;
-
-    --color-bg-primary: #0A0A0A;
-    --color-bg-secondary: #161616;
-
-    --color-text-primary: #F5F5F5;
-    --color-text-secondary: #BBBBBB;
-    --color-text-muted: #777777;
-
-    --color-button-primary: #FFFFFF;
-    --color-button-hover: #CCCCCC;
-    --color-link: #F5F5F5;
-    --color-link-hover: #FF7A45;
-
-    --color-border: #2E2E2E;
+    --color-header: #2E0B08;
+    --color-barn: #52150F;
+    --color-barn-line: #40100B;
   }
 }
 
@@ -67,7 +65,8 @@ html, body {
 }
 
 body {
-  background: var(--color-bg-primary);
+  /* 헛간의 세로 널빤지 */
+  background: repeating-linear-gradient(90deg, var(--color-barn) 0 62px, var(--color-barn-line) 62px 66px);
   color: var(--color-text-primary);
 }
 

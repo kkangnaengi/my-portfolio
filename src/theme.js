@@ -1,7 +1,7 @@
 import { createTheme } from '@mui/material/styles';
 
 /**
- * 컬러 팔레트 디자인 시스템 기반 테마.
+ * 옥수수 농장 컨셉 테마.
  * 시스템 다크모드(prefers-color-scheme)를 자동으로 따릅니다.
  * 컴포넌트에서는 index.css 의 --color-* 변수를 사용합니다.
  */
@@ -10,20 +10,20 @@ const theme = createTheme({
   colorSchemes: {
     light: {
       palette: {
-        primary: { main: '#111111', contrastText: '#FFFFFF' },
-        secondary: { main: '#E9E6E1' },
-        background: { default: '#FFFFFF', paper: '#F5F5F5' },
-        text: { primary: '#111111', secondary: '#555555' },
-        divider: '#E5E5E5',
+        primary: { main: '#4A2E1B', contrastText: '#FFF9E8' },
+        secondary: { main: '#FFF0B8' },
+        background: { default: '#FFF9E8', paper: '#FFFEF8' },
+        text: { primary: '#3B2414', secondary: '#6B5340' },
+        divider: '#E6D3A8',
       },
     },
     dark: {
       palette: {
-        primary: { main: '#FFFFFF', contrastText: '#0A0A0A' },
-        secondary: { main: '#2A2926' },
-        background: { default: '#0A0A0A', paper: '#161616' },
-        text: { primary: '#F5F5F5', secondary: '#BBBBBB' },
-        divider: '#2E2E2E',
+        primary: { main: '#FFE08A', contrastText: '#1E1A12' },
+        secondary: { main: '#3A3320' },
+        background: { default: '#1E1A12', paper: '#2A2418' },
+        text: { primary: '#FFF3D6', secondary: '#D6C49E' },
+        divider: '#4A3F27',
       },
     },
   },
@@ -31,6 +31,9 @@ const theme = createTheme({
     fontFamily: '"Roboto", "Helvetica", "Arial", sans-serif',
   },
   shape: { borderRadius: 8 },
+  components: {
+    MuiButton: { styleOverrides: { root: { borderRadius: 999 } } },
+  },
   spacing: 8,
 });
 

@@ -28,6 +28,9 @@ export default function SectionCard({ id, title, isDark = false, isTinted = fals
       variant="outlined"
       sx={{
         width: '100%',
+        flexShrink: 0,
+        borderWidth: 3,
+        borderRadius: 4,
         bgcolor: getBgColor(isDark, isTinted),
         color: isDark ? 'var(--color-bg-primary)' : 'var(--color-text-primary)',
         borderColor: isDark ? 'var(--color-primary)' : 'var(--color-border)',
@@ -36,7 +39,7 @@ export default function SectionCard({ id, title, isDark = false, isTinted = fals
       <CardContent sx={{ p: { xs: 3, md: 5 } }}>
         <Box
           component="h2"
-          sx={{ m: 0, mb: 2, fontSize: { xs: '1.5rem', md: '2rem' }, lineHeight: 1.3 }}
+          sx={{ m: 0, mb: 2, fontFamily: 'var(--font-title)', fontWeight: 400, fontSize: { xs: '1.5rem', md: '2rem' }, lineHeight: 1.3 }}
         >
           { title }
         </Box>

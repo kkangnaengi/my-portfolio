@@ -5,11 +5,12 @@ import { Box, Container } from '@mui/material';
  *
  * Props:
  * @param {node} children - 페이지 내용 [Required]
+ * @param {string} maxWidth - 최대 너비 (sm, md, lg, xl) [Optional, 기본값: 'md']
  *
  * Example usage:
  * <PageContainer>...</PageContainer>
  */
-export default function PageContainer({ children }) {
+export default function PageContainer({ children, maxWidth = 'md' }) {
   return (
     <Box
       sx={{
@@ -21,7 +22,7 @@ export default function PageContainer({ children }) {
       }}
     >
       <Container
-        maxWidth="md"
+        maxWidth={ maxWidth }
         sx={{ py: 4, px: { xs: 2, md: 3 }, display: 'flex', flexDirection: 'column', gap: 3 }}
       >
         { children }
